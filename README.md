@@ -11,9 +11,3 @@ Founder of e4 Labs. I build SaaS products, mobile apps and self-hosted infrastru
 
 ## Tech Stack
 Flutter • Next.js • TypeScript • Supabase • PostgreSQL • Docker • Linux • Firebase • Cloudflare
-
-## Products
-- Sendikal
-- Soolo
-- BaseUp
-- Agora
