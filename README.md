@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Oğuzhan Yıldırım
 
-<!--
-**mazisel/mazisel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of e4 Labs. I build SaaS products, mobile apps and self-hosted infrastructure.
 
-Here are some ideas to get you started:
+## Current Focus
+- Sendikal — union management platform
+- Supabase self-hosting and migration tools
+- Flutter mobile apps
+- E-signature and document workflows
+- Docker, Portainer, Cloudflare and Linux infrastructure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Flutter • Next.js • TypeScript • Supabase • PostgreSQL • Docker • Linux • Firebase • Cloudflare
+
+## Products
+- Sendikal
+- Soolo
+- BaseUp
+- Agora
